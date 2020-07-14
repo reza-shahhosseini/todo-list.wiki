@@ -9,4 +9,4 @@ Open `Index.html` and update goals as you wish
 
 # How can I contribute to the project
 You can contribute by forking the project and proposing Pull Requests.
-Check [Issues](https://github.com/reza-shahhosseini/issues) to see the current areas that need help
+Check [Issues](https://github.com/reza-shahhosseini/todo-list/issues) to see the current areas that need help
